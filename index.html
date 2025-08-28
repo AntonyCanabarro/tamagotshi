@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tamagotchi Virtual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="areaDoJogo">
+        <div class="header">
+            <div class="name-container">
+                <div id="pet-name" class="pet-name">Tamagotchi</div>
+                <button id="edit-name-btn" class="edit-name-btn" title="Editar nome">
+                    <i class="fas fa-edit"></i>
+                </button>
+            </div>
+            <div id="status-age" class="age-display">0 dias</div>
+        </div>
+        
+        <div class="pet-container">
+            <div id="pet-image" class="pet-image egg"></div>
+            <div id="pet-mood" class="pet-mood">😊</div>
+        </div>
+        
+        <div class="status-container">
+            <div class="status-item">
+                <div class="status-label">
+                    <div class="status-icon"><i class="fas fa-heart"></i></div>
+                    Saúde
+                </div>
+                <div class="progress-bar">
+                    <div id="health-bar" class="progress-fill health-bar"></div>
+                </div>
+                <div id="status-health" class="status-value">100%</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">
+                    <div class="status-icon"><i class="fas fa-utensils"></i></div>
+                    Fome
+                </div>
+                <div class="progress-bar">
+                    <div id="hunger-bar" class="progress-fill hunger-bar"></div>
+                </div>
+                <div id="status-hunger" class="status-value">100%</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">
+                    <div class="status-icon"><i class="fas fa-laugh"></i></div>
+                    Felicidade
+                </div>
+                <div class="progress-bar">
+                    <div id="happiness-bar" class="progress-fill happiness-bar"></div>
+                </div>
+                <div id="status-happiness" class="status-value">100%</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">
+                    <div class="status-icon"><i class="fas fa-bolt"></i></div>
+                    Energia
+                </div>
+                <div class="progress-bar">
+                    <div id="energy-bar" class="progress-fill energy-bar"></div>
+                </div>
+                <div id="status-energy" class="status-value">100%</div>
+            </div>
+            
+            <div class="status-item">
+                <div class="status-label">
+                    <div class="status-icon"><i class="fas fa-soap"></i></div>
+                    Higiene
+                </div>
+                <div class="progress-bar">
+                    <div id="cleanliness-bar" class="progress-fill cleanliness-bar"></div>
+                </div>
+                <div id="status-cleanliness" class="status-value">100%</div>
+            </div>
+        </div>
+        
+        <div class="action-buttons">
+            <button id="action-feed" class="action-button">
+                <i class="fas fa-utensils"></i>
+                <span>Alimentar</span>
+            </button>
+            
+            <button id="action-play" class="action-button">
+                <i class="fas fa-gamepad"></i>
+                <span>Brincar</span>
+            </button>
+            
+            <button id="action-sleep" class="action-button">
+                <i class="fas fa-bed"></i>
+                <span>Dormir</span>
+            </button>
+            
+            <button id="action-clean" class="action-button">
+                <i class="fas fa-bath"></i>
+                <span>Limpar</span>
+            </button>
+        </div>
+        
+        <div class="game-controls">
+            <button id="save-game-btn" class="game-button">
+                <i class="fas fa-save"></i>
+                Salvar
+            </button>
+            
+            <button id="load-game-btn" class="game-button">
+                <i class="fas fa-folder-open"></i>
+                Carregar
+            </button>
+            
+            <button id="reset-game-btn" class="game-button danger">
+                <i class="fas fa-redo"></i>
+                Reiniciar
+            </button>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="modal-button">OK</button>
+            </div>
+        </div>
+
+        <div id="name-modal" class="modal">
+            <div class="modal-content">
+                <h3>Editar Nome do Pet</h3>
+                <input type="text" id="name-input" maxlength="15" placeholder="Digite o novo nome">
+                <div class="modal-buttons">
+                    <button id="confirm-name-btn" class="modal-button">Confirmar</button>
+                    <button id="cancel-name-btn" class="modal-button secondary">Cancelar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
